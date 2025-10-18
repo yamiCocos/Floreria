@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- responsivo-->
+    <title>Floral</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css">
+    <!-- Bootstrap-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <!-- iconos-->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- Encabezado que contiene barra de navegacion-->
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top p-3 shadow-sm" id="mainNav">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <a class="navbar-brand d-flex align-items-center" href="#inicio">
+                    <img src="imagenes/logo.png" alt="Logo" style="width: 70px; margin-right: 10px">
+                    <h1 class="nombre h4 mb-2 me-4">Tulipanes y Sueños</h1>
+                </a>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                    <ul class="navbar-nav ms-auto ">
+                        <li class="nav-item">
+                            <a class="nav-link custom-btn active shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                href="#inicio">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link custom-btn active shadow-sm p-3 mb-5 bg-body-tertiary rounded "
+                                href="#catalogo">Catalogo</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link custom-btn active shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                href="#promociones">Promociones</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link custom-btn active shadow-sm p-3 mb-5 bg-body-tertiary rounded"
+                                href="#galeria">Galeria</a>
+                        </li>
+                    </ul>
+                    <div class="iconos p-5">
+                        <i class="bi bi-box-seam mx-1"></i>
+                        <i class="bi bi-cart4 mx-1"></i>
+                        <i class="bi bi-credit-card mx-1"></i>
+                        <i class="bi bi-telephone mx-1"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- cuerpo que contiene cada una de las secciones-->
+        <main data-bs-spy="scroll" data-bs-target="#mainNav" data-bs-root-margin="0px 0px -40%"
+            data-bs-smooth-scroll="true" class="scrollspy-example bg-body-tertiary" tabindex="0">
+            <!-- inicio-->
+            <section id="inicio" class="py-5" style="background-image: url('imagenes/fondo\ rosa.jpg'); padding-top: 100px; background-size: cover; background-position: center;">
+                <div class="container">
+                    <div class="row align-items-center ">
+                        <div class="col-md-6 text-center mb-4 mb-md-0 p-5">
+                            <h1 class="display-5 text-dark mb-4 fw-boldc py-5">Transforma cualquier día en una
+                                celebración
+                                con nuestros vibrantes tulipanes</h1>
+                            <p class="lead mb-4">Un regalo que florece en el corazón</p>
+                            <a href="#catalogo" class="btn btn-lg btn-secondary custom-btn-grey shadow">Ver Catálogo de
+                                Productos</a>
+                        </div>
+                        <div class="col-md-6">
+                            <img src="imagenes/arreglo 1.jpg" alt="El mas vendido" class="d-block w-100">
+                        </div>
+                    </div>
+            </section>
+
+            <!-- promociones-->
+            <section id="promociones" class="py-5 bg-white">
+                <div class="container">
+                    <h2 class="text-center mb-5 display-5"> Nuestras Promociones Exclusivas </h2>
+
+                    <div class="row row-cols-1 row-cols-md-3 g-4">
+                        <div class="col">
+                            <div class="card h-100 shadow-lg border-0 text-center">
+                                <h5 class="card-header bg-pink-custom text-white fw-bold">Ramo de la Semana</h5>
+                                <img src="imagenes/ramo.jpg" class="card-img-top" alt="Ramo de la Semana">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <p class="card-text mb-3"> 20% de descuento en todos los ramos grandes. </p>
+                                    <div class="mt-auto">
+                                        <a href="#catalogo" class="btn btn-warning custom-btn">Ver Oferta</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-lg border-0 text-center">
+                                <h5 class="card-header bg-pink-custom text-white fw-bold">Envíos Gratis</h5>
+                                <img src="imagenes/envio gratis.png" class="card-img-top" alt="Envios Gratis">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <p class="card-text mb-3">
+                                        En pedidos mayores a $500 pesos en la ciudad.
+                                    </p>
+                                    <div class="mt-auto">
+                                        <a href="#catalogo" class="btn btn-info custom-btn">Compra Ahora</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-lg border-0 text-center">
+                                <h5 class="card-header bg-pink-custom text-white fw-bold">Suscripción</h5>
+                                <img src="imagenes/membresia.jpg" class="card-img-top" alt="Membresía Floral">
+                                <div class="card-body d-flex flex-column justify-content-between">
+                                    <p class="card-text mb-3"> Recibe flores frescas cada mes con 15% de descuento.</p>
+                                    <div class="mt-auto">
+                                        <a href="#apartados" class="btn btn-secondary custom-btn">Suscribirse</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- carrusel-->
+            <section id="galeria" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5 display-5"> Galería de Momentos </h2>
+
+        <div id="galeriaCarousel" class="carousel slide shadow-lg" data-bs-ride="carousel">
+
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#galeriaCarousel" data-bs-slide-to="0" class="active"
+                    aria-current="true"></button>
+                <button type="button" data-bs-target="#galeriaCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#galeriaCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner rounded-3">
+
+                <div class="carousel-item active" data-bs-interval="4000">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 d-flex justify-content-center align-items-center"> <img src="imagenes/arreglo 1.jpg" class="img-fluid rounded-start" alt="Arreglo de Tulipán Clásico" style="max-width: 90%;"> </div>
+                        
+                        <div class="col-md-6 text-center text-md-start p-4">
+                            <div class="bg-light p-3 rounded h-100 d-flex flex-column justify-content-center">
+                                <h4 class="text-dark">Tulipán Clásico</h4>
+                                <p class="lead mb-2 text-warning">$550 MXN</p>
+                                <p class="text-dark">La opción perfecta para expresar amor y elegancia. Nuestro arreglo clásico de tulipanes es el favorito de nuestros clientes y el más solicitado para cualquier ocasión.</p>
+                                <a href="#cotiza" class="btn btn-sm btn-dark mt-3">Solicita el Tuyo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="4000">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                            <img src="imagenes/arreglo 2.jpg" class="img-fluid rounded-start" alt="Ramo de Rosas Rojas" style="max-width: 90%;">
+                        </div>
+                        <div class="col-md-6 text-center text-md-start p-4">
+                            <div class="bg-light p-3 rounded h-100 d-flex flex-column justify-content-center">
+                                <h4 class="text-dark">Tulipanes Amarillos</h4>
+                                <p class="lead mb-2 text-warning">$690 MXN</p>
+                                <p class="text-dark">Un clásico inigualable, ideal para San Valentín, aniversarios o cualquier momento donde el amor sea el protagonista. ¡La pasión en cada pétalo!</p>
+                                <a href="#cotiza" class="btn btn-sm btn-dark mt-3">Solicita el Tuyo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item" data-bs-interval="4000">
+                    <div class="row align-items-center">
+                        <div class="col-md-6 d-flex justify-content-center align-items-center">
+                             <img src="imagenes/arreglo 3.jpg" class="img-fluid rounded-start" alt="Arreglo de Girasoles" style="max-width: 90%;">
+                        </div>
+                        <div class="col-md-6 text-center text-md-start p-4">
+                            <div class="bg-light p-3 rounded h-100 d-flex flex-column justify-content-center">
+                                <h4 class="text-dark">Tulipanes Azules</h4>
+                                <p class="lead mb-2 text-warning">$480 MXN</p>
+                                <p class="text-dark">Los girasoles son perfectos para levantar el ánimo y transmitir alegría. Un regalo vibrante para celebrar la amistad o un nuevo comienzo.</p>
+                                <a href="#cotiza" class="btn btn-sm btn-dark mt-3">Solicita el Tuyo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#galeriaCarousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#galeriaCarousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+
+    </div>
+</section>
+
+            <!-- catalogo-->
+            <section id="catalogo" class="py-5 bg-light">
+                <div class="container">
+                    <h2 class="text-center mb-5 display-5"> Catálogo de Productos y Arreglos </h2>
+
+                    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center">
+                                <img src="imagenes/flor 2.jpg" class="card-img-top" alt="Arreglo Rosado">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Armonía Rosada</h5>
+                                    <p class="card-text text-muted mb-3">$450 MXN</p>
+                                    <a href="#" class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center">
+                                <img src="imagenes/flor 10.jpg" class="card-img-top" alt="Canasta Mixta">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Canasta de Amor</h5>
+                                    <p class="card-text text-muted mb-3">$600 MXN</p>
+                                    <a href="#" class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center">
+                                <img src="imagenes/flor 9.jpg" class="card-img-top" alt="Ramo Elegante">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Ramo Elegante</h5>
+                                    <p class="card-text text-muted mb-3">$720 MXN</p>
+                                    <a href="#" class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center"><img src="imagenes/flor 8.jpg"
+                                    class="card-img-top" alt="Caja Sorpresa">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Caja Sorpresa</h5>
+                                    <p class="card-text text-muted mb-3">$550 MXN</p><a href="#"
+                                        class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center"><img src="imagenes/flor 7.jpg"
+                                    class="card-img-top" alt="Orquídea">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Orquídea Pura</h5>
+                                    <p class="card-text text-muted mb-3">$890 MXN</p><a href="#"
+                                        class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center"><img src="imagenes/flor 1.jpg"
+                                    class="card-img-top" alt="Corazón Floral">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Corazón Floral</h5>
+                                    <p class="card-text text-muted mb-3">$950 MXN</p><a href="#"
+                                        class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center"><img src="imagenes/flor 5.jpg"
+                                    class="card-img-top" alt="Plantas de Interior">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Plantas de Interior</h5>
+                                    <p class="card-text text-muted mb-3">$300 MXN</p><a href="#"
+                                        class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center"><img src="imagenes/flor 4.jpg"
+                                    class="card-img-top" alt="Flores Secas">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Flores Secas Artísticas</h5>
+                                    <p class="card-text text-muted mb-3">$400 MXN</p><a href="#"
+                                        class="btn btn-primary mt-auto custom-btn-grey">Compra Ahora</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="card h-100 shadow-sm border-0 text-center"><img src="imagenes/flor 3.jpg"
+                                    class="card-img-top" alt="Servicio de Eventos">
+                                <div class="card-body d-flex flex-column">
+                                    <h5 class="card-title">Servicio de Eventos</h5>
+                                    <p class="card-text text-muted mb-3">Cotizar</p><a href="#cotiza"
+                                        class="btn btn-primary mt-auto custom-btn-grey">Cotiza Aquí</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </main>
+
+
+        <!-- redes sociales-->
+
+        <footer class="bg-dark py-4 text-white">
+            <div class="container text-center">
+                <div class="row">
+                    <div class="col-md-6 mb-3 mb-md-0">
+                        <p>&copy; 2025 Tulipanes y Sueños. Todos los derechos reservados.</p>
+                    </div>
+                    <div class="col-md-6">
+                        <h5 class="mb-3">Síguenos en Redes Sociales</h5>
+                        <a href=""><i class="bi bi-facebook"></i></a>
+                        <a href=""><i class="bi bi-twitter"></i></a>
+                        <a href=""><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
